@@ -1,0 +1,68 @@
+{
+    "soda":  {
+                 "appDir":  "",
+                 "exe":  "SodaMusic.exe",
+                 "launcher":  "SodaMusicLauncher.exe",
+                 "versionName":  "3.9.0",
+                 "versionCode":  "30090000",
+                 "windowTitle":  "汽水音乐",
+                 "dataDir":  "%APPDATA%\\SodaMusic",
+                 "screenshots":  42,
+                 "scrollNotches":  5,
+                 "scrollWaitMs":  550,
+                 "listPoint":  [
+                                   1000,
+                                   600
+                               ],
+                 "settleMs":  900
+             },
+    "netease":  {
+                    "dataRoot":  "%LOCALAPPDATA%\\NetEase\\CloudMusic",
+                    "webdb":  "Library\\webdb.dat"
+                },
+    "layout":  {
+                   "screen":  [
+                                  1920,
+                                  1080
+                              ],
+                   "rowPitch":  48,
+                   "listTop":  334,
+                   "listBottom":  950,
+                   "numberColumn":  [
+                                        220,
+                                        292
+                                    ],
+                   "titleColumn":  [
+                                       325,
+                                       620
+                                   ],
+                   "titleMaxX":  900,
+                   "artistColumn":  [
+                                        925,
+                                        1250
+                                    ],
+                   "albumColumn":  [
+                                       1285,
+                                       1705
+                                   ],
+                   "durationStartX":  1705,
+                   "greyLuma":  150,
+                   "greyLumaGrey":  79,
+                   "ocr":  {
+                               "crop":  [
+                                            200,
+                                            315,
+                                            1920,
+                                            965
+                                        ],
+                               "scale":  2
+                           }
+               },
+    "search":  {
+                   "concurrency":  4,
+                   "delayMs":  120,
+                   "maxAttempts":  2,
+                   "userAgent":  "LunaPC/3.9.0(20260101)",
+                   "apiBase":  "https://api.qishui.com"
+               }
+}
